@@ -13,6 +13,6 @@ public void DoThings() {
      // Do stuff with VTuber data ... 
 ```
 ## Further Information
-If you need in depth information regarding HoloSharp, you can view it in the other documentation pages.
+Further documentation will be created soon! (Hopefully)
 ```
 
